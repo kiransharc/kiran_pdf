@@ -1,0 +1,5 @@
+{
+  "name": "Copy of QuickFill PDF",
+  "description": "A standalone, client-side PDF viewer and editor. View PDF files, fill out forms by adding text and checkmarks, and save the modified document locally without any server uploads.",
+  "requestFramePermissions": []
+}
